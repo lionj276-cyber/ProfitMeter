@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Profit Meter</string>
+    <string name="accessibility_service_description">Reads the fare and pickup distance on inDrive ride requests and shows an estimated-profit panel. It never taps, accepts or rejects rides, and nothing leaves your phone.</string>
+</resources>
